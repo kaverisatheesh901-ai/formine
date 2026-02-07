@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>For Adithya</title>
+
+<style>
+body {
+    margin: 0;
+    height: 100vh;
+    background: linear-gradient(135deg, #1f1c2c, #928dab);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+    font-family: "Georgia", serif;
+}
+
+.container {
+    text-align: center;
+    color: #ffffff;
+    max-width: 800px;
+    padding: 40px;
+    animation: fadeIn 2s ease-in-out;
+}
+
+h1 {
+    font-size: 3.5rem;
+    margin-bottom: 10px;
+    letter-spacing: 2px;
+}
+
+h2 {
+    font-weight: normal;
+    font-size: 1.4rem;
+    margin-bottom: 40px;
+    opacity: 0.9;
+}
+
+button {
+    padding: 14px 36px;
+    font-size: 1.1rem;
+    border: none;
+    border-radius: 40px;
+    background: #e63946;
+    color: white;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+}
+
+button:hover {
+    background: #ff4d6d;
+    transform: translateY(-2px);
+}
+
+.love-text {
+    display: none;
+    margin-top: 50px;
+    font-size: 1.6rem;
+    line-height: 2.2rem;
+    animation: riseUp 2s ease forwards;
+}
+
+.signature {
+    margin-top: 30px;
+    font-size: 1.2rem;
+    opacity: 0.85;
+    font-style: italic;
+}
+
+/* Animations */
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+@keyframes riseUp {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* Floating hearts */
+.heart {
+    position: absolute;
+    bottom: -20px;
+    color: rgba(255, 100, 150, 0.6);
+    font-size: 18px;
+    animation: floatUp 8s linear infinite;
+}
+
+@keyframes floatUp {
+    0% { transform: translateY(0); opacity: 1; }
+    100% { transform: translateY(-120vh); opacity: 0; }
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+    <h1>Adithya</h1>
+    <h2>This is for you.</h2>
+
+    <button onclick="revealLove()">Open</button>
+
+    <div class="love-text" id="loveText">
+        <p>
+            I don’t know when it happened,<br>
+            but somewhere between the conversations,<br>
+            the laughter, and the quiet moments,<b
